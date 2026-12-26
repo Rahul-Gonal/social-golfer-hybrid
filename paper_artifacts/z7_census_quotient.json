@@ -1,0 +1,119 @@
+{
+  "problem": "social-golfer-35-5-3",
+  "group": "5 x Z_7",
+  "raw_bases_enumerated": 216,
+  "raw_canonical_base_rounds_without_pair_dedup": 240,
+  "duplicate_covered_pair_sets": 24,
+  "raw_240_normalizer_isomorphism_classes": 1,
+  "raw_240_normalizer_class_sizes": [
+    240
+  ],
+  "stabilizer_order_base_round_in_2160": 3,
+  "stabilizer_order_7round_in_15120": 21,
+  "normalizer_group": "(Z_7^5 ><| Z_6^diag) ><| S_5 with choice of any of 21 five-groups",
+  "normalizer_transforms_per_base": 15120,
+  "normalizer_isomorphism_classes": 1,
+  "class_sizes": [
+    216
+  ],
+  "design_isomorphism_classes": 1,
+  "design_class_sizes": [
+    216
+  ],
+  "design_wl_collisions": 0,
+  "design_iso_merged_pairs": 0,
+  "resolvable_design_wl_collisions": 0,
+  "resolvable_design_iso_merged_pairs": 0,
+  "non_diagonal_scaling_check": {
+    "total_non_diagonal_scalings": 7770,
+    "preserve_diagonal_z7_action": 0,
+    "collision_free_when_re_expanded_by_z7": 0,
+    "sample_preserving_scalings": []
+  },
+  "all_classes_extend_to_R9": true,
+  "all_classes_yield_5K33_plus_K5": true,
+  "sat_extension_by_class": [
+    {
+      "design_class": 0,
+      "normalizer_classes": [
+        0
+      ],
+      "representative_base_idx": 0,
+      "representative_base_round": [
+        [
+          3,
+          12,
+          16,
+          29
+        ],
+        [
+          4,
+          8,
+          27,
+          31
+        ],
+        [
+          5,
+          17,
+          25,
+          34
+        ],
+        [
+          6,
+          9,
+          15,
+          24
+        ],
+        [
+          11,
+          19,
+          22,
+          30
+        ],
+        [
+          0,
+          7,
+          14,
+          21,
+          28
+        ],
+        [
+          1,
+          13,
+          18,
+          23,
+          33
+        ],
+        [
+          2,
+          10,
+          20,
+          26,
+          32
+        ]
+      ],
+      "total_bases_in_class": 216,
+      "sat_status": "SAT",
+      "verified": true,
+      "verify_msg": "VALID rounds=9 pairs_covered=540/595 min_deg=30 max_deg=31 max_possible_deg=34",
+      "elapsed_sec": 0.0337
+    }
+  ],
+  "complement_graphs_by_class": [
+    {
+      "design_class": 0,
+      "representative_base_idx": 0,
+      "missing_edges": 55,
+      "component_counts": {
+        "K_5": 1,
+        "K_{3,3}": 5
+      },
+      "deg_counts": {
+        "3": 30,
+        "4": 5
+      },
+      "is_5K33_plus_K5": true
+    }
+  ],
+  "total_elapsed_sec": 4.2
+}

@@ -1,0 +1,34 @@
+{
+  "problem": "social-golfer-35-5-3",
+  "group": "5 x Z_7",
+  "transversal": true,
+  "uniform_b_g": 3,
+  "symmetry_fixed": "group_5=[0,7,14,21,28], x[1][6]=True, canonical group min-ordering",
+  "enumeration_complete": true,
+  "enumeration_sec": 0.22,
+  "sat_eval_sec": 12.08,
+  "sat_timeout_per_base_sec": 15.0,
+  "total_bases": 216,
+  "sat_count": 216,
+  "unsat_count": 0,
+  "timeout_count": 0,
+  "sat_rate": 1.0,
+  "sample_witness_base_idx": 0,
+  "normalizer_isomorphism_classes": 1,
+  "normalizer_class_sizes": [
+    216
+  ],
+  "design_isomorphism_classes": 1,
+  "design_class_sizes": [
+    216
+  ],
+  "all_classes_yield_5K33_plus_K5": true,
+  "quotient_artifact": "paper_artifacts/z7_census_quotient.json",
+  "raw_canonical_base_rounds_without_pair_dedup": 240,
+  "duplicate_covered_pair_sets": 24,
+  "raw_240_normalizer_class_sizes": [
+    240
+  ],
+  "stabilizer_order_base_round_in_2160": 3,
+  "stabilizer_order_7round_in_15120": 21
+}

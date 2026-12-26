@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "sgp-45-5",
+    "participants": 45,
+    "group_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "initial_best": 9,
+    "bound": 10,
+    "r_target": 10,
+    "achieved_rounds": 10,
+    "improved": true,
+    "winning_stage": "RTD(5,9)+LNS(drop=1)",
+    "verify_msg": "VALID rounds=10 pairs_covered=900/990 min_deg=40 max_deg=40 max_possible_deg=44",
+    "saved_paths": [
+      "results/BEST_sgp-45-5_R10.json"
+    ],
+    "stage_notes": [
+      "1shot:Z_10=none",
+      "1shot:Z2xZ5=none",
+      "RTD(5,9)+1rSAT=none",
+      "RTD(5,9)+LNS(d1)=HIT"
+    ],
+    "elapsed_sec": 30.46
+  },
+  {
+    "slug": "sgp-55-5",
+    "participants": 55,
+    "group_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "initial_best": 11,
+    "bound": 13,
+    "r_target": 12,
+    "achieved_rounds": 11,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_12=none",
+      "1shot:Z2xZ6=none",
+      "1shot:Z3xZ4=none",
+      "RTD(5,11)+1rSAT=none",
+      "RTD(5,11)+LNS(d1)=none",
+      "RTD(5,11)+LNS(d2)=none",
+      "p-1:Z_11=1b->none"
+    ],
+    "elapsed_sec": 80.95
+  },
+  {
+    "slug": "sgp-60-5",
+    "participants": 60,
+    "group_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "initial_best": 12,
+    "bound": 14,
+    "r_target": 13,
+    "achieved_rounds": 12,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_13=none",
+      "p-1:Z_12=0_bases",
+      "p-1:Z2xZ6=1b->none",
+      "p-1:Z3xZ4=0_bases"
+    ],
+    "elapsed_sec": 70.24
+  },
+  {
+    "slug": "sgp-42-6",
+    "participants": 42,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "initial_best": 7,
+    "bound": 8,
+    "r_target": 8,
+    "achieved_rounds": 7,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_8=none",
+      "1shot:Z2xZ4=none",
+      "1shot:Z2xZ2xZ2=none",
+      "1shot:D4=none",
+      "RTD(6,7)+1rSAT=none",
+      "RTD(6,7)+LNS(d1)=none",
+      "RTD(6,7)+LNS(d2)=none",
+      "p-1:Z_7=16b->none"
+    ],
+    "elapsed_sec": 16.36
+  },
+  {
+    "slug": "sgp-48-6",
+    "participants": 48,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "initial_best": 8,
+    "bound": 9,
+    "r_target": 9,
+    "achieved_rounds": 8,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_9=none",
+      "1shot:Z3xZ3=none",
+      "RTD(6,8)+1rSAT=none",
+      "RTD(6,8)+LNS(d1)=none",
+      "RTD(6,8)+LNS(d2)=none",
+      "p-1:Z_8=0_bases",
+      "p-1:Z2xZ4=0_bases",
+      "p-1:Z2xZ2xZ2=1b->none",
+      "p-1:D4=0_bases"
+    ],
+    "elapsed_sec": 68.4
+  },
+  {
+    "slug": "sgp-54-6",
+    "participants": 54,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "initial_best": 9,
+    "bound": 10,
+    "r_target": 10,
+    "achieved_rounds": 9,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_10=none",
+      "1shot:Z2xZ5=none",
+      "RTD(6,9)+1rSAT=none",
+      "RTD(6,9)+LNS(d1)=none",
+      "RTD(6,9)+LNS(d2)=none",
+      "p-1:Z_9=0_bases",
+      "p-1:Z3xZ3=1b->none"
+    ],
+    "elapsed_sec": 52.03
+  },
+  {
+    "slug": "sgp-66-6",
+    "participants": 66,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "initial_best": 11,
+    "bound": 13,
+    "r_target": 12,
+    "achieved_rounds": 12,
+    "improved": true,
+    "winning_stage": "RTD(6,11)+LNS(drop=1)",
+    "verify_msg": "VALID rounds=12 pairs_covered=1980/2145 min_deg=60 max_deg=60 max_possible_deg=65",
+    "saved_paths": [
+      "results/BEST_sgp-66-6_R12.json"
+    ],
+    "stage_notes": [
+      "1shot:Z_12=none",
+      "1shot:Z2xZ6=none",
+      "1shot:Z3xZ4=none",
+      "RTD(6,11)+1rSAT=none",
+      "RTD(6,11)+LNS(d1)=HIT"
+    ],
+    "elapsed_sec": 36.43
+  },
+  {
+    "slug": "sgp-72-6",
+    "participants": 72,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "initial_best": 13,
+    "bound": 14,
+    "r_target": 14,
+    "achieved_rounds": 13,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "stage_notes": [
+      "1shot:Z_14=none",
+      "p-1:Z_13=0_bases"
+    ],
+    "elapsed_sec": 25.44
+  }
+]

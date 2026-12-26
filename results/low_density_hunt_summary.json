@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "social-golfer-33-7-1",
+    "on_site": true,
+    "participants": 33,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "initial_best": 8,
+    "bound": 10,
+    "achieved_rounds": 9,
+    "improved": true,
+    "winning_stage": "PhaseA-Orbit(Z_8)+SAT(1r)",
+    "verify_msg": "VALID rounds=9 pairs_covered=468/528 min_deg=27 max_deg=30 max_possible_deg=32",
+    "saved_paths": [
+      "results/BEST_social-golfer-33-7-1_R9.json",
+      "records/social-golfer-33-7-1.txt"
+    ],
+    "cascaded": [],
+    "elapsed_sec": 114.75
+  },
+  {
+    "slug": "social-golfer-34-6-2",
+    "on_site": true,
+    "participants": 34,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    "initial_best": 8,
+    "bound": 10,
+    "achieved_rounds": 8,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT(coll=20,degEx=0)",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 103.54
+  },
+  {
+    "slug": "social-golfer-37-8-1",
+    "on_site": true,
+    "participants": 37,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "initial_best": 9,
+    "bound": 11,
+    "achieved_rounds": 9,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT(coll=14,degEx=0)",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 101.42
+  }
+]

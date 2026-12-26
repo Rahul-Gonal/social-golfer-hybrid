@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "sga-16-4-1-k34",
+    "on_site": false,
+    "participants": 16,
+    "group_sizes": [
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 6,
+    "improved": true,
+    "winning_stage": "Stage1.5-DirectSAT",
+    "verify_msg": "VALID rounds=6 pairs_covered=108/120 min_deg=12 max_deg=15 max_possible_deg=15",
+    "saved_paths": [
+      "results/BEST_sga-16-4-1-k34_R6.json"
+    ],
+    "cascaded": [],
+    "group_reports": [],
+    "elapsed_sec": 21.93
+  },
+  {
+    "slug": "sga-17-3-2-k34",
+    "on_site": false,
+    "participants": 17,
+    "group_sizes": [
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 5,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "group_reports": [
+      "1shot:Z_6=none",
+      "1shot:Z2xZ3=none",
+      "Z_5_bases=32",
+      "DirectSAT(R=6)=UNKNOWN"
+    ],
+    "elapsed_sec": 90.14
+  },
+  {
+    "slug": "sga-18-2-3-k34",
+    "on_site": false,
+    "participants": 18,
+    "group_sizes": [
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 5,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "group_reports": [
+      "1shot:Z_6=none",
+      "1shot:Z2xZ3=none",
+      "Z_5_bases=32",
+      "DirectSAT(R=6)=UNKNOWN"
+    ],
+    "elapsed_sec": 90.43
+  },
+  {
+    "slug": "sga-19-1-4-k34",
+    "on_site": false,
+    "participants": 19,
+    "group_sizes": [
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 5,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "group_reports": [
+      "1shot:Z_6=none",
+      "1shot:Z2xZ3=none",
+      "Z_5_bases=1",
+      "DirectSAT(R=6)=UNKNOWN"
+    ],
+    "elapsed_sec": 90.29
+  }
+]

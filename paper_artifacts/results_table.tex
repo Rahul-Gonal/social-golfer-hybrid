@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\caption{Verified Improvements and Exact Maximality Proofs for Open SGP/SGA Variants}
+\label{tab:sgp_sga_results}
+\begin{tabular}{lccccccl}
+\hline
+Target & $v$ & Group Sizes & Prev Best & New / Max $R$ & Upper Bound & $|E_{\text{miss}}|$ & Notes \\
+\hline
+\texttt{sga-16-4-1-k34} & 16 & $3^{4}, 4^{1}$ & 5 & \textbf{6} & 6 & 12 & Closed \\
+\texttt{social-golfer-25-5-1} & 25 & $4^{5}, 5^{1}$ & 5 & \textbf{6} & 7 & 60 & New Record \\
+\texttt{social-golfer-26-4-2} & 26 & $4^{4}, 5^{2}$ & 5 & \textbf{6} & 7 & 61 & New Record \\
+\texttt{sga-31-5-1-k56} & 31 & $5^{5}, 6^{1}$ & 2 & \textbf{6} & 7 & 75 & New Record \\
+\texttt{sga-32-4-2-k56} & 32 & $5^{4}, 6^{2}$ & 3 & \textbf{4} & 7 & 216 & New Record \\
+\texttt{sga-33-3-3-k56} & 33 & $5^{3}, 6^{3}$ & 3 & \textbf{4} & 7 & 228 & New Record \\
+\texttt{social-golfer-33-7-1} & 33 & $4^{7}, 5^{1}$ & 8 (RTD(5,8) - 7) & \textbf{9} & 10 & 60 & New Record (On-Site) \\
+\texttt{sga-34-2-4-k56} & 34 & $5^{2}, 6^{4}$ & 3 & \textbf{4} & 7 & 241 & New Record \\
+\texttt{social-golfer-34-6-2} & 34 & $4^{6}, 5^{2}$ & 8 (RTD(5,8) - 6) & \textbf{9} & 10 & 57 & New Record (On-Site) \\
+\texttt{social-golfer-35-5-3} & 35 & $4^{5}, 5^{3}$ & 8 (RTD(5,8) - 5) & \textbf{9} & 9 & 55 & Closed (On-Site) \\
+\texttt{social-golfer-36-4-4} & 36 & $4^{4}, 5^{4}$ & 8 (RTD(5,8) - 4) & \textbf{9} & 9 & 54 & Closed (On-Site) \\
+\texttt{sga-42-8-2-k45} & 42 & $4^{8}, 5^{2}$ & 8 & \textbf{10} & 12 & 181 & New Record \\
+\texttt{sga-43-7-3-k45} & 43 & $4^{7}, 5^{3}$ & 8 & \textbf{10} & 12 & 183 & New Record \\
+\texttt{sga-44-6-4-k45} & 44 & $4^{6}, 5^{4}$ & 8 & \textbf{10} & 12 & 186 & New Record \\
+\texttt{sgp-45-5} & 45 & $5^{9}$ & 9 (RTD(5,9)) & \textbf{10} & $10^{*}$ & 90 & Matches $10^{*}$\textsuperscript{a,b} \\
+\texttt{sga-45-5-5-k45} & 45 & $4^{5}, 5^{5}$ & 8 & \textbf{10} & 12 & 190 & New Record \\
+\texttt{sga-46-4-6-k45} & 46 & $4^{4}, 5^{6}$ & 8 & \textbf{10} & 12 & 195 & New Record \\
+\texttt{sga-47-3-7-k45} & 47 & $4^{3}, 5^{7}$ & 8 & \textbf{9} & 12 & 289 & New Record \\
+\texttt{sga-48-2-8-k45} & 48 & $4^{2}, 5^{8}$ & 8 & \textbf{9} & 12 & 300 & New Record \\
+\texttt{sgp-66-6} & 66 & $6^{11}$ & 11 (RTD(6,11)) & \textbf{12} & 13 & 165 & Table 4 $+1$\textsuperscript{b} \\
+\texttt{sga-13-3-1-k34} & 13 & $3^{3}, 4^{1}$ & 4 & 4 & 5 & -- & DRAT-certified ($R=5$ impossible) \\
+\texttt{sga-14-2-2-k34} & 14 & $3^{2}, 4^{2}$ & 4 & 4 & 5 & -- & DRAT-certified ($R=5$ impossible) \\
+\hline
+\end{tabular}
+\par\smallskip
+\footnotesize
+\textsuperscript{a}\,Miller, Valkov \& Abel (\emph{Symmetry}, 2026, 18, 269) Table~4 lists $10^{*}$, while Lemma~3 lists $v=45$ among possible exceptions; $R=10$ is not claimed to prove $R=11$ impossible.\\
+\textsuperscript{b}\,Independently rediscovered via \texttt{RTD($k,q$)+LNS(drop=1)}; prior art: G.~Witt-D\"orring (Zenodo, Sept~28, 2026, DOI \texttt{10.5281/zenodo.23022519}) proved $W(2p-1,p)\ge 2p$.
+\end{table}

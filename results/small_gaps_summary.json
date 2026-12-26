@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "sga-13-3-1-k34",
+    "on_site": false,
+    "participants": 13,
+    "group_sizes": [
+      3,
+      3,
+      3,
+      4
+    ],
+    "initial_best": 4,
+    "bound": 5,
+    "achieved_rounds": 4,
+    "improved": false,
+    "winning_stage": "EXACT_UNSAT_PROOF",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 0.12
+  },
+  {
+    "slug": "sga-14-2-2-k34",
+    "on_site": false,
+    "participants": 14,
+    "group_sizes": [
+      3,
+      3,
+      4,
+      4
+    ],
+    "initial_best": 4,
+    "bound": 5,
+    "achieved_rounds": 4,
+    "improved": false,
+    "winning_stage": "EXACT_UNSAT_PROOF",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 0.1
+  },
+  {
+    "slug": "sga-22-3-2-k45",
+    "on_site": false,
+    "participants": 22,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 5,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 24.92
+  },
+  {
+    "slug": "sga-23-2-3-k45",
+    "on_site": false,
+    "participants": 23,
+    "group_sizes": [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    "initial_best": 5,
+    "bound": 6,
+    "achieved_rounds": 5,
+    "improved": false,
+    "winning_stage": "NO_IMPROVEMENT",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "elapsed_sec": 23.69
+  }
+]

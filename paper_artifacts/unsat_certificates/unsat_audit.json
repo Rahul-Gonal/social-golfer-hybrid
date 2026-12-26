@@ -1,0 +1,150 @@
+{
+  "certificates": [
+    {
+      "slug": "sga-13-3-1-k34",
+      "participants": 13,
+      "group_sizes": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "infeasible_rounds": 5,
+      "proved_max_rounds": 4,
+      "symmetry_breaking": "Round 0 pinned canonically to [[0, 1, 2], [3, 4, 5], [6, 7, 8], [9, 10, 11, 12]] (provably WLOG by S_13 transitivity); no lex/round-ordering clauses",
+      "primary_cnf": {
+        "path": "paper_artifacts/unsat_certificates/sga-13-3-1-k34_R5.cnf",
+        "encoding": "direct pairwise no-repeat (with pair meet vars) + Sinz sequential counters",
+        "vars": 3008,
+        "clauses": 7301,
+        "bytes": 100701,
+        "sha256": "af14aae2a8d472eaf0ec2690fe7a72fbe7eaae183f0465037ae0f126c7058f62"
+      },
+      "drat_proof": {
+        "path": "paper_artifacts/unsat_certificates/sga-13-3-1-k34_R5.drat",
+        "lines": 336843,
+        "bytes": 24674827,
+        "sha256": "e33391ab8c8ca6fb0be874f5e730dee76b916a1fde1067e9cca5a93670d48d0c",
+        "verify_drat_py": {
+          "status": "VERIFIED",
+          "output": "VERIFIED sga-13-3-1-k34_R5.drat: vars=3008 clauses=7301 steps=336843 (RUP=174334, RAT=0, TAUT=0, DEL=162509, DEL_IGNORED=0) in 210.004s",
+          "elapsed_sec": 210.1426
+        },
+        "drat_trim": {
+          "status": "NOT_INSTALLED"
+        }
+      },
+      "cross_solver_primary_cnf": {
+        "Cadical195": {
+          "result": "UNSAT",
+          "elapsed_sec": 4.3717
+        },
+        "Cadical153": {
+          "result": "UNSAT",
+          "elapsed_sec": 3.5364
+        },
+        "Glucose4": {
+          "result": "UNSAT",
+          "elapsed_sec": 5.3356
+        },
+        "Minisat22": {
+          "result": "UNSAT",
+          "elapsed_sec": 33.2194
+        }
+      },
+      "cross_solver_secondary_cnf": {
+        "encoding": "pysat CardEnc.pairwise AMO + CardEnc.equals(totalizer) + meet vars",
+        "vars": 2028,
+        "clauses": 6086,
+        "solvers": {
+          "Cadical195": {
+            "result": "UNSAT",
+            "elapsed_sec": 4.3758
+          },
+          "Glucose4": {
+            "result": "UNSAT",
+            "elapsed_sec": 5.2031
+          },
+          "Minisat22": {
+            "result": "TIMEOUT_2M_CONFLICTS",
+            "elapsed_sec": 35.5883
+          }
+        }
+      }
+    },
+    {
+      "slug": "sga-14-2-2-k34",
+      "participants": 14,
+      "group_sizes": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "infeasible_rounds": 5,
+      "proved_max_rounds": 4,
+      "symmetry_breaking": "Round 0 pinned canonically to [[0, 1, 2], [3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13]] (provably WLOG by S_14 transitivity); no lex/round-ordering clauses",
+      "primary_cnf": {
+        "path": "paper_artifacts/unsat_certificates/sga-14-2-2-k34_R5.cnf",
+        "encoding": "direct pairwise no-repeat (with pair meet vars) + Sinz sequential counters",
+        "vars": 3484,
+        "clauses": 8456,
+        "bytes": 117829,
+        "sha256": "7a25bf3f4cb6e721ffc53ecee5deb82bb1441f1111b88680026130b1caab0c93"
+      },
+      "drat_proof": {
+        "path": "paper_artifacts/unsat_certificates/sga-14-2-2-k34_R5.drat",
+        "lines": 444388,
+        "bytes": 41445657,
+        "sha256": "6d396f5a81829c34318a9a75633085497cfd1872ed278f5e4f3cd50a7aff6c71",
+        "verify_drat_py": {
+          "status": "VERIFIED",
+          "output": "VERIFIED sga-14-2-2-k34_R5.drat: vars=3484 clauses=8456 steps=444388 (RUP=229377, RAT=0, TAUT=0, DEL=215011, DEL_IGNORED=0) in 301.480s",
+          "elapsed_sec": 301.6253
+        },
+        "drat_trim": {
+          "status": "NOT_INSTALLED"
+        }
+      },
+      "cross_solver_primary_cnf": {
+        "Cadical195": {
+          "result": "UNSAT",
+          "elapsed_sec": 6.5601
+        },
+        "Cadical153": {
+          "result": "UNSAT",
+          "elapsed_sec": 6.6918
+        },
+        "Glucose4": {
+          "result": "UNSAT",
+          "elapsed_sec": 13.1179
+        },
+        "Minisat22": {
+          "result": "TIMEOUT_2M_CONFLICTS",
+          "elapsed_sec": 34.087
+        }
+      },
+      "cross_solver_secondary_cnf": {
+        "encoding": "pysat CardEnc.pairwise AMO + CardEnc.equals(totalizer) + meet vars",
+        "vars": 2244,
+        "clauses": 6958,
+        "solvers": {
+          "Cadical195": {
+            "result": "UNSAT",
+            "elapsed_sec": 5.2184
+          },
+          "Glucose4": {
+            "result": "UNSAT",
+            "elapsed_sec": 20.0435
+          },
+          "Minisat22": {
+            "result": "TIMEOUT_2M_CONFLICTS",
+            "elapsed_sec": 24.0136
+          }
+        }
+      }
+    }
+  ],
+  "drat_verifier": "verifier/verify_drat.py",
+  "drat_trim_available": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "social-golfer-33-7-1",
+    "on_site": true,
+    "participants": 33,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "initial_best": 9,
+    "bound": 10,
+    "achieved_rounds": 9,
+    "improved": false,
+    "winning_stage": "PhaseA-Only(Z_9:0(0_bases), Z3xZ3:0(0_bases), Z_8:282(UNSAT_OR_TIMEOUT(SAT_2r)), Z2xZ4:109(UNSAT_OR_TIMEOUT(SAT_2r)))",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "group_reports": [
+      {
+        "group": "Z_9",
+        "p": 9,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 15.76
+      },
+      {
+        "group": "Z3xZ3",
+        "p": 9,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 18.16
+      },
+      {
+        "group": "Z_8",
+        "p": 8,
+        "bases_tested": 282,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT_2r)",
+        "elapsed_sec": 18.77
+      },
+      {
+        "group": "Z2xZ4",
+        "p": 8,
+        "bases_tested": 109,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT_2r)",
+        "elapsed_sec": 18.49
+      }
+    ],
+    "elapsed_sec": 71.18
+  },
+  {
+    "slug": "social-golfer-34-6-2",
+    "on_site": true,
+    "participants": 34,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    "initial_best": 8,
+    "bound": 10,
+    "achieved_rounds": 9,
+    "improved": true,
+    "winning_stage": "PhaseA-Orbit(Z_8)+SAT(1r)",
+    "verify_msg": "VALID rounds=9 pairs_covered=504/561 min_deg=28 max_deg=31 max_possible_deg=33",
+    "saved_paths": [
+      "results/BEST_social-golfer-34-6-2_R9.json",
+      "records/social-golfer-34-6-2.txt"
+    ],
+    "cascaded": [],
+    "group_reports": [
+      {
+        "group": "Z_9",
+        "p": 9,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 0.0
+      },
+      {
+        "group": "Z3xZ3",
+        "p": 9,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 0.0
+      },
+      {
+        "group": "Z_8",
+        "p": 8,
+        "bases_tested": 55,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT_2r)",
+        "elapsed_sec": 14.89
+      },
+      {
+        "group": "Z2xZ4",
+        "p": 8,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 17.98
+      },
+      {
+        "group": "Z2xZ2xZ2",
+        "p": 8,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 0.02
+      },
+      {
+        "group": "D4",
+        "p": 8,
+        "bases_tested": 0,
+        "outcome": "0_bases",
+        "elapsed_sec": 18.01
+      }
+    ],
+    "elapsed_sec": 63.7
+  },
+  {
+    "slug": "social-golfer-37-8-1",
+    "on_site": true,
+    "participants": 37,
+    "group_sizes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "initial_best": 9,
+    "bound": 11,
+    "achieved_rounds": 9,
+    "improved": false,
+    "winning_stage": "PhaseA-Only(Z_9:441(UNSAT_OR_TIMEOUT(SAT+2xLNS)), Z3xZ3:500(UNSAT_OR_TIMEOUT(SAT+2xLNS)), Z_8:500(UNSAT_OR_TIMEOUT(SAT_2r)), Z2xZ4:500(UNSAT_OR_TIMEOUT(SAT_2r)))",
+    "verify_msg": "",
+    "saved_paths": [],
+    "cascaded": [],
+    "group_reports": [
+      {
+        "group": "Z_9",
+        "p": 9,
+        "bases_tested": 441,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT+2xLNS)",
+        "elapsed_sec": 20.78
+      },
+      {
+        "group": "Z3xZ3",
+        "p": 9,
+        "bases_tested": 500,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT+2xLNS)",
+        "elapsed_sec": 21.23
+      },
+      {
+        "group": "Z_8",
+        "p": 8,
+        "bases_tested": 500,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT_2r)",
+        "elapsed_sec": 6.35
+      },
+      {
+        "group": "Z2xZ4",
+        "p": 8,
+        "bases_tested": 500,
+        "outcome": "UNSAT_OR_TIMEOUT(SAT_2r)",
+        "elapsed_sec": 10.93
+      }
+    ],
+    "elapsed_sec": 59.3
+  }
+]

@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pure-stdlib verification suite
+        run: python3 verifier/verify_all.py
+
+      - name: Install solver Python dependencies
+        run: python3 -m pip install --upgrade pip && python3 -m pip install -r requirements.txt
+
+      - name: Ensure g++ supports C++23
+        run: g++ --version
+
+      - name: Build C++23 bitmask engine (release + ASan/UBSan)
+        run: make CXX=g++ all asan
+
+      - name: Run test suite
+        run: make CXX=g++ PYTHON=python3 test

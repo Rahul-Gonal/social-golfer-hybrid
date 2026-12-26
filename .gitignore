@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# C++ build artifacts
+build/
+*.o
+*.so
+*.dylib
+*.dSYM/
+*.out
+
+# Solver caches and logs
+.cache/
+.solve/
+*.log
+prefixes_*.jsonl
+
+# Local secrets & environment
+.env
+.env.*
+*credentials*.json
+*secret*
+
+# OS & editor files
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Proof files (ignore ad-hoc proofs, keep committed certificates)
+*.cnf
+*.drat
+!paper_artifacts/unsat_certificates/*.cnf
+!paper_artifacts/unsat_certificates/*.drat

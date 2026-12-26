@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, schedules, or UNSAT certificates, please cite it as below."
+title: "social-golfer-hybrid: Partial Finite-Group Actions and SAT/LNS for Adjacent-Size Social Golfer Problems"
+authors:
+  - name: "Rahul G"
+    alias: "Rahul-Gonal"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "MIT"
+repository-code: "https://github.com/Rahul-Gonal/social-golfer-hybrid"
+keywords:
+  - "social-golfer-problem"
+  - "combinatorial-designs"
+  - "adjacent-group-sizes"
+  - "sat-solving"
+  - "cadical"
+  - "drat"
+  - "large-neighborhood-search"
